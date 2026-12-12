@@ -73,30 +73,21 @@ The project considers privacy and representation risks.
 
 The limited sample inspection does not establish that the entire dataset is free of personal information.
 
+
 ## 7. Project Structure
 
-The current project directory is organized as follows:
-
 ```text
-nlp-assignment-2/
+Amharic-News-Article-Summarization/
 │
 ├── data/
-│   ├── evaluation_results_100.csv
-│   ├── evaluation_results_500_adaptive.csv
-│   ├── evaluation_results_500_one_sentence.csv
+│   ├── evaluation_results_500.csv
 │   ├── evaluation_results_test.csv
 │   ├── privacy_audit_sample.csv
 │   ├── summary_analysis_500.csv
-│   ├── test_sample_50.csv
-│   ├── train_sample_100.csv
 │   └── validation_analysis_300.csv
 │
 ├── notebooks/
 │   └── Amharic_News_Summarization.ipynb
-│
-├── results/
-│
-├── src/
 │
 ├── analyze_dataset.py
 ├── analyze_summaries.py
@@ -104,12 +95,10 @@ nlp-assignment-2/
 ├── inspect_dataset.py
 ├── main.py
 ├── summarizer.py
-│
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
-
-The `src/` and `results/` folders are included in the structure; their internal contents can be documented once verified.
 
 ## 8. Installation and Usage
 
