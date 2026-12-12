@@ -1,0 +1,10 @@
+
+pandas
+numpy
+scikit-learn
+datasets
+rouge-score
+matplotlib
+nltk
+tqdm
+ipykernel

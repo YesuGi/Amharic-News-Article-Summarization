@@ -1,0 +1,29 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Experimental and preliminary data
+data/evaluation_results_100.csv
+data/evaluation_results_500_adaptive.csv
+data/evaluation_results_500_one_sentence.csv
+data/train_sample_100.csv
+data/test_sample_50.csv
+
+# Local VS Code workspace settings
+nlp-assignment-2.code-workspace
