@@ -4,13 +4,6 @@ import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 
-# --------------------------------
-# CONFIGURATION
-# --------------------------------
-
-MIN_SENTENCES = 1
-MAX_SENTENCES = 4
-
 
 # --------------------------------
 # SENTENCE SEGMENTATION
@@ -53,11 +46,7 @@ def split_sentences(text):
 
 def determine_sentence_count(article, total_sentences=None):
     sentences = split_sentences(article)
-
-    if not sentences:
-        return 0
-
-    return 1
+    return min(1, len(sentences))
 
 # --------------------------------
 # TF-IDF SENTENCE RANKING

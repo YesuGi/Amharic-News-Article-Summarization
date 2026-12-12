@@ -143,6 +143,8 @@ Other limitations include:
 
 Future improvements could explore semantic sentence ranking, better Amharic text preprocessing, abstractive summarization, and human evaluation.
 
+**Dependence on Article Position:** The Lead-based method assumes that the most important information in a news article is usually presented near the beginning. This makes the opening sentence a reasonable choice for generating a short extractive summary. However, some articles introduce important details, explanations, or conclusions later in the text. By selecting only the first sentence, the method may overlook significant information appearing toward the end of an article, resulting in an incomplete representation of the news. The current implementation does not analyze the entire article to determine whether a later sentence contains more important information.
+
 ## 10. Author
 
 Developed as part of an NLP course assignment on local-language text summarization by @Yesu_Gi

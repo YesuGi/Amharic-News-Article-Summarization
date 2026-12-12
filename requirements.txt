@@ -1,10 +1,10 @@
 
-pandas
-numpy
-scikit-learn
-datasets
-rouge-score
-matplotlib
-nltk
-tqdm
-ipykernel
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+datasets==5.2.0
+rouge-score==0.1.2
+matplotlib==3.11.2
+nltk==3.10.4
+tqdm==4.70.1
+ipykernel==7.4.0
